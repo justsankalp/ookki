@@ -1,0 +1,27 @@
+{
+  "name": "ookki",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build --base=./ --outDir docs",
+    "test": "node tests/policies.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "@fontsource-variable/newsreader": "^5.3.1",
+    "@fontsource-variable/noto-sans-tamil": "^5.3.1",
+    "@supabase/supabase-js": "^2.121.0",
+    "fflate": "^0.8.4",
+    "idb-keyval": "^6.3.0",
+    "lucide": "^1.96.0"
+  },
+  "private": true,
+  "devDependencies": {
+    "vite": "^8.4.6",
+    "@electric-sql/pglite": "^0.6.4"
+  }
+}

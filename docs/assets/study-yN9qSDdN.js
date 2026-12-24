@@ -1,1 +1,0 @@
-function e(){location.hash=`vision`}export{e as draw};
