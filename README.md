@@ -13,7 +13,7 @@ An institution in the making, rooted in Bharat. How can people with unusual idea
 
 ## Personal data
 
-By default no account is needed. Entries, progress, sketches and attachments live in IndexedDB for this browser and origin. Draft text in a tab is temporary. Press **Save entry** to keep an entry, including attachments of up to 8 MB total. Recording requires a secure context, a supported browser and microphone permission. Revisions retain old attachments. Use a personal device.
+No account is needed for local use. The live site supports optional sync. Create a separate Ūkki account in [Storage and backups](https://ookki.sankalp.life/#settings), confirm your email, then sign in on each device. To transfer work created before signing in, use **Copy local entries** on the original device. Entries, progress, sketches and attachments live in IndexedDB for this browser and origin. Draft text in a tab is temporary. Press **Save entry** to keep an entry, including attachments of up to 8 MB total. Recording requires a secure context, a supported browser and microphone permission. Revisions retain old attachments. Use a personal device.
 
 **Export ZIP** regularly. Keep the archive private. It includes Markdown with the latest notes, original attachments and a JSON history including progress. **Restore ZIP** merges revisions by ID, including revisions made on other devices. The latest device timestamp determines the current version. Only restore trusted archives. Large archives require sufficient free memory. Clearing site data can erase unsynced work. The site and reading list are public. Do not commit personal files.
 
@@ -25,11 +25,11 @@ The site ships with a complete curated catalog in `src/catalog.json`. The option
 
 ## Optional Supabase setup
 
-The live build starts with this integration disabled. To enable it on your own deployment, use a fresh project.
+The deployed build connects to a dedicated Supabase project. A fresh build from source starts with sync disabled unless you configure the environment. To enable it on your own deployment, use a fresh project.
 
 1. Run `schema.sql` in the SQL editor. Set the Auth site URL to the actual deployment URL. Configure email authentication. For a private group restrict registrations and invite only the intended members.
 2. Put the project URL and **publishable** key in the ignored `.env.local` as `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`. All Vite client variables become public. Never use secret or service role credentials.
 3. Rebuild. Test with two accounts before using personal material. Verify that each sees only its own notebook and both can read only deliberately submitted Circle posts.
-4. Export the local ZIP before signing in. Once signed in, restore it to copy local study history into that account. Separate account caches remain in this browser after sign-out.
+4. Export the local ZIP before signing in. Once signed in, use **Copy local entries** or restore the ZIP to copy study history into that account. Separate account caches remain in this browser after sign-out.
 
 Signed-in devices exchange new revisions on save, focus, reconnection and at 30-second intervals while visible. The journal stores attachments inline. Revisions are append-only, including old files. This is designed for a small notebook. Watch storage, keep independent backups, and test provider limits for larger entries. Database access rules isolate accounts. Data is not end-to-end encrypted. All signed-in readers can see text posted to Circle. Authors can withdraw their posts.

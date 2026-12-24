@@ -11,8 +11,9 @@ let local,
   busy = false;
 function status(s) {
   syncStatus = s;
-  const tag = document.querySelector("#status");
-  if (tag) tag.textContent = s;
+  document
+    .querySelectorAll("#status, [data-sync]")
+    .forEach((tag) => (tag.textContent = s));
 }
 function sort() {
   journal.sort((a, b) => b.time - a.time || b.id.localeCompare(a.id));
@@ -160,6 +161,25 @@ export function backup() {
     new Blob([zipSync(files, { level: 1 })], { type: "application/zip" }),
     "ookki-" + new Date().toISOString().slice(0, 10) + ".zip",
   );
+}
+export async function copyLocal() {
+  if (!user) return 0;
+  const records = await values(createStore("ookki-v1-local", "revisions"));
+  const ids = new Set(journal.map((r) => r.id));
+  const missing = records.filter((r) => !ids.has(r.id));
+  if (!missing.length) return 0;
+  if (
+    !confirm(
+      "Copy " +
+        missing.length +
+        " local changes, including earlier versions and files, to " +
+        user.email +
+        "? A local copy will remain.",
+    )
+  )
+    return null;
+  await commit(missing);
+  return missing.length;
 }
 export async function restore(file) {
   const z = unzipSync(new Uint8Array(await file.arrayBuffer()), {

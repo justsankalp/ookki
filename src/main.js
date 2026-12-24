@@ -77,7 +77,8 @@ async function route() {
     else document.getElementById(page)?.scrollIntoView();
   } else {
     if (!window.isSecureContext) {
-      app.innerHTML='<main class="wrap" id="content"><h1>Open the secure atlas</h1><p>Use HTTPS to keep your study record in one browser location.</p><a class="source" href="https://ookki.sankalp.life/#study">Open the atlas securely</a></main>';
+      app.innerHTML =
+        '<main class="wrap" id="content"><h1>Open the secure atlas</h1><p>Use HTTPS to keep your study record in one browser location.</p><a class="source" href="https://ookki.sankalp.life/#study">Open the atlas securely</a></main>';
       return;
     }
     study ??= await import("./study.js");

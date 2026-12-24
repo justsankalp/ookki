@@ -8,8 +8,8 @@ create table public.ookki_log (
 alter table public.ookki_log enable row level security;
 revoke all on public.ookki_log from anon,authenticated;
 grant select,insert on public.ookki_log to authenticated;
-create policy own_read on public.ookki_log for select to authenticated using(auth.uid()=owner_id);
-create policy own_write on public.ookki_log for insert to authenticated with check(auth.uid()=owner_id);
+create policy own_read on public.ookki_log for select to authenticated using((select auth.uid())=owner_id);
+create policy own_write on public.ookki_log for insert to authenticated with check((select auth.uid())=owner_id);
 
 -- Only text deliberately copied to this table is shared with other signed-in readers.
 create table public.ookki_circle(
@@ -21,5 +21,8 @@ revoke all on public.ookki_circle from anon,authenticated;
 grant select,delete on public.ookki_circle to authenticated;
 grant insert(body) on public.ookki_circle to authenticated;
 create policy circle_read on public.ookki_circle for select to authenticated using(true);
-create policy circle_write on public.ookki_circle for insert to authenticated with check(auth.uid()=owner_id);
-create policy circle_withdraw on public.ookki_circle for delete to authenticated using(auth.uid()=owner_id);
+create policy circle_write on public.ookki_circle for insert to authenticated with check((select auth.uid())=owner_id);
+create policy circle_withdraw on public.ookki_circle for delete to authenticated using((select auth.uid())=owner_id);
+
+create index ookki_circle_owner on public.ookki_circle(owner_id);
+create index ookki_circle_recent on public.ookki_circle(created_at desc);

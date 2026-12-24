@@ -11,6 +11,7 @@ import {
   syncStatus,
   configured,
   backup,
+  copyLocal,
   restore,
 } from "./store.js";
 import { $, esc as e, icon, toast, edit, media } from "./editor.js";
@@ -313,7 +314,16 @@ function settings() {
     `<div class="columns">
  <section><h2>Backups</h2><p>Export a ZIP with Markdown, original attachments and a JSON history. Keep it private. Restore a trusted archive to merge revisions on another device.</p>
  <div class="tools"><button class="btn" id="export">${icon("download")} Export ZIP</button><button class="outline" id="import">Restore ZIP</button><input id="archive" type="file" hidden accept=".zip"></div><p>Clearing site data can erase local work. This browser keeps a copy even after sign-out. Use a personal device.</p></section>
- <section><h2>${user ? "Signed in" : "Device sync"}</h2>${!configured ? "<p>Sync is off. Entries stay in this browser on this device. Export regularly to keep another copy.</p>" : user ? `<p>${e(user.email)} · ${e(syncStatus)}</p><button class="outline" id="out">Sign out</button>` : `<p>Your signed-in notebook is separate. Export local notes first, then restore the ZIP after signing in.</p><form id="auth"><label>Email<input type="email" required autocomplete="email"></label><label>Password<input type="password" required minlength="8" autocomplete="current-password"></label><div class="tools"><button class="btn">Sign in</button><button class="outline" id="signup">Create account</button></div></form>`}</section></div>`
+ <section><h2>${user ? "Signed in" : "Device sync"}</h2>${
+   !configured
+     ? "<p>Sync is off. Entries stay in this browser on this device. Export regularly to keep another copy.</p>"
+     : user
+       ? `<p>${e(user.email)} · <span data-sync>${e(syncStatus)}</span></p>
+ <p>Saved entries and progress sync automatically. If you studied before signing in, copy those entries to your account once on each device.</p>
+ <div class="tools"><button class="btn" id="copy">Copy local entries</button><button class="outline" id="out">Sign out</button></div>
+ <details id="change-password"><summary>Change password</summary><form id="change"><label>New password<input type="password" required minlength="8" autocomplete="new-password"></label><button class="btn">Update password</button></form></details>`
+       : `<p>Create an Ūkki account here, then confirm your email. Sign in with the same account on each device. You can copy existing local notes after signing in.</p><form id="auth"><label>Email<input type="email" required autocomplete="email"></label><label>Password<input type="password" required minlength="8" autocomplete="current-password"></label><div class="tools"><button class="btn">Sign in</button><button class="outline" id="signup">Create account</button></div><button type="button" class="text" id="forgot">Email a password reset link</button></form><p id="auth-message" role="status"></p>`
+ }</section></div>`
   );
 }
 function circle() {
@@ -323,7 +333,7 @@ function circle() {
       "A question for others",
       user
         ? "Posts are visible to everyone with an account here. Your notebook stays private."
-        : "Shared discussion is offline. Save a question privately for a future conversation.",
+        : "Save a question privately, or sign in to share a post with other readers.",
     ) +
     (user
       ? `<form id="post"><label>Share with all signed-in readers<textarea required maxlength="4000" rows="4"></textarea></label><button class="btn">Share post</button></form><div id="feed"></div>`
@@ -414,7 +424,7 @@ function render() {
     )
     .join(
       "",
-    )}</nav><div class="pair"><a href="#settings" title="Storage and backups" class="storage" aria-label="Storage and backups">${icon(user ? "cloud" : "cloud-off")} <span id="status">${e(syncStatus)}</span></a>${action("new", plus + " Note", "btn")}</div></header><main id="content" tabindex="-1">${screen}</main><footer class="row"><a href="#home">← The vision</a><div class="muted">${user ? e(syncStatus) : "Saved in this browser only · Export regularly"}</div><a href="#settings">Storage & backups ${icon("settings")}</a></footer></div>`;
+    )}</nav><div class="pair"><a href="#settings" title="Storage and backups" class="storage" aria-label="Storage and backups">${icon(user ? "cloud" : "cloud-off")} <span id="status">${e(syncStatus)}</span></a>${action("new", plus + " Note", "btn")}</div></header><main id="content" tabindex="-1">${screen}</main><footer class="row"><a href="#home">← The vision</a><div class="muted">${user ? "<span data-sync>" + e(syncStatus) + "</span>" : "Saved in this browser only · Export regularly"}</div><a href="#settings">Storage & backups ${icon("settings")}</a></footer></div>`;
   for (let el of app.querySelectorAll("details"))
     if (
       expanded.includes(el.querySelector("[data-edit]")?.dataset.edit) &&
@@ -443,16 +453,58 @@ function render() {
       }
     };
   }
+  if ($("#copy"))
+    $("#copy").onclick = async () => {
+      try {
+        const count = await copyLocal();
+        if (count !== null) {
+          render();
+          toast(
+            count ? "Local entries copied" : "No new local entries to copy.",
+          );
+        }
+      } catch {
+        toast("Could not copy entries. Check storage and try again.");
+      }
+    };
+  if ($("#change"))
+    $("#change").onsubmit = async (ev) => {
+      ev.preventDefault();
+      const { error } = await db.auth.updateUser({
+        password: ev.target.elements[0].value,
+      });
+      if (!error) ev.target.reset();
+      toast(error ? error.message : "Password updated");
+    };
+  if ($("#forgot"))
+    $("#forgot").onclick = async (ev) => {
+      const email = $("#auth").elements[0];
+      if (!email.reportValidity()) return;
+      ev.target.disabled = true;
+      const { error } = await db.auth.resetPasswordForEmail(email.value);
+      ev.target.disabled = false;
+      if ($("#auth-message"))
+        $("#auth-message").textContent = error
+          ? error.message
+          : "Check your email for the reset link.";
+    };
   if ($("#auth"))
     $("#auth").onsubmit = async (ev) => {
       ev.preventDefault();
       const [email, password] = ev.target.elements;
-      const register = ev.submitter.id === "signup";
+      const register = ev.submitter?.id === "signup";
+      const message = $("#auth-message");
+      message.textContent = register ? "Creating your account…" : "Signing in…";
+      if (ev.submitter) ev.submitter.disabled = true;
       const { error } = await db.auth[
         register ? "signUp" : "signInWithPassword"
       ]({ email: email.value, password: password.value });
-      if (error) toast(error.message);
-      else if (register) toast("Check your email for confirmation.");
+      if (ev.submitter) ev.submitter.disabled = false;
+      message.textContent = error
+        ? error.message
+        : register
+          ? "Check your email to confirm your Ūkki account."
+          : "Signed in.";
     };
   if ($("#out"))
     $("#out").onclick = async () => {
@@ -511,10 +563,28 @@ app.addEventListener("change", async (ev) => {
   render();
 });
 addEventListener("atlas-refresh", () => {
-  if (!$("#post") && !$("#auth") && !$("#search:focus")) render();
+  if (
+    !$("#post") &&
+    !$("#auth") &&
+    !$("#change input:focus") &&
+    !$("#search:focus")
+  )
+    render();
 });
 export async function draw(name, arg) {
+  const callback = /^(access_token|error|error_code)=/.test(name);
+  const recovery =
+    callback &&
+    new URLSearchParams(location.hash.slice(1)).get("type") === "recovery";
   await ready;
+  if (callback) {
+    history.replaceState(null, "", location.pathname + "#settings");
+    name = "settings";
+    if (!user)
+      toast(
+        "This email link may have expired. Sign in or request another link.",
+      );
+  }
   if (location.hash.slice(1).split("/")[0] !== name) return;
   page =
     Object.hasOwn(nav, name) || ["case", "settings"].includes(name)
@@ -530,4 +600,8 @@ export async function draw(name, arg) {
   app.innerHTML = '<div class="atlas"></div>';
   render();
   scrollTo({ top: 0, behavior: "instant" });
+  if (recovery && $("#change-password")) {
+    $("#change-password").open = true;
+    $("#change input").focus();
+  }
 }
