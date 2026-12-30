@@ -1,5 +1,403 @@
 [
   {
+    "id": "power",
+    "title": "When You Had Power",
+    "author": "Susan Kaye Quinn",
+    "format": "Novel",
+    "series": "Nothing is Promised",
+    "volume": 1,
+    "pitch": "Power engineer Lucía tends kelp farms and solar lilies on Power Island One. She’s looking for a family to come home to after work. Instead she finds evidence someone on the island is trying very hard to hide.",
+    "url": "https://susankayequinn.com/books/when-you-had-power"
+  },
+  {
+    "id": "garden",
+    "title": "A Half-Built Garden",
+    "author": "Ruthanna Emrys",
+    "format": "Novel",
+    "pitch": "A Chesapeake watershed volunteer answers a sensor alert in the small hours and finds extraterrestrial visitors. They have a rescue plan for humanity. The people who have been nursing Earth back to health have questions.",
+    "label": "Editor’s pick",
+    "url": "https://fivebooks.com/best-books/the-best-solarpunk-books-sarena-ulibarri/"
+  },
+  {
+    "id": "verso",
+    "title": "The Roamers",
+    "author": "Francesco Verso",
+    "format": "Novel",
+    "series": "I camminatori",
+    "volume": 1,
+    "from": "Italian",
+    "pitch": "A group in Rome gets access to nanomachines that change how they eat. With a 3D printer to make almost everything else, what’s left to keep them in the city?",
+    "url": "https://www.flametreepublishing.com/the-roamers-isbn-9781787588332.html"
+  },
+  {
+    "id": "ministry",
+    "title": "The Ministry for the Future",
+    "author": "Kim Stanley Robinson",
+    "format": "Novel",
+    "kind": "Climate fiction",
+    "pitch": "It opens in India during a heatwave so fierce that even getting into a lake offers no relief. In Zurich a small agency has a mandate to speak for everyone yet to be born. What power does that give it over a central bank?",
+    "url": "https://www.hachettebookgroup.com/titles/kim-stanley-robinson/the-ministry-for-the-future/9780316300162/"
+  },
+  {
+    "id": "toolcase",
+    "title": "Murder in the Tool Library",
+    "author": "A. E. Marling",
+    "format": "Novel",
+    "pitch": "In a sun-powered garden city you can borrow almost anything. Someone has killed a painter at the library of things, and an improvised team of citizens has to solve a crime their society scarcely remembers how to handle.",
+    "url": "https://www.barnesandnoble.com/w/murder-in-the-tool-library-a-e-marling/1144354144",
+    "series": "Solarpunk Mysteries",
+    "volume": 1
+  },
+  {
+    "id": "lost",
+    "title": "The Lost Cause",
+    "author": "Cory Doctorow",
+    "format": "Novel",
+    "pitch": "Young people are rebuilding a California city to welcome people displaced by climate change. Their fiercest opposition lives close enough to come to every council meeting. For anyone who likes their future politically messy.",
+    "label": "Audio excerpt",
+    "url": "https://craphound.com/lostcause/2023/10/12/the-lost-cause-excerpt/"
+  },
+  {
+    "id": "semiosis",
+    "title": "Semiosis",
+    "author": "Sue Burke",
+    "format": "Novel",
+    "kind": "Planetary ecology",
+    "series": "Semiosis",
+    "volume": 1,
+    "pitch": "The settlers of Pax have drawn up a fine charter for living in harmony with nature. The first harvest reveals a gap in the plan. Nobody thought to negotiate with the plants.",
+    "url": "https://semiosispax.com/"
+  },
+  {
+    "id": "sync",
+    "title": "Sync Chrome City",
+    "author": "Shel Graves",
+    "format": "Novel",
+    "series": "Solarpunk Transformation",
+    "volume": 1,
+    "pitch": "Geneva grew up among utopians. Right now she’d settle for passing her exams. Then her roommate collapses and Geneva tumbles into a world of underground music, protesters and minds that can reach into one another.",
+    "url": "https://sheltopianpress.com/sync-chrome-city/"
+  },
+  {
+    "id": "walk",
+    "title": "Walkaway",
+    "author": "Cory Doctorow",
+    "format": "Novel",
+    "kind": "Post-scarcity fiction",
+    "pitch": "Three friends walk out of the economy. With discarded materials and machines that can make other machines, they build places anyone can live in. Then a discovery makes the very rich want back in.",
+    "url": "https://craphound.com/walkaway/2017/03/20/read-communist-party-the-first-chapter-of-walkaway/",
+    "label": "First chapter"
+  },
+  {
+    "id": "amoss",
+    "title": "Amos the Amazing",
+    "author": "Jorah Kai",
+    "format": "Novel",
+    "pitch": "Start in Chongqing in 2038 with a scoop of dangerously spicy ice cream. Chase a nine-tailed fox out of a green city and into a dream world where a boy’s soul is up for grabs.",
+    "url": "https://jorahkai.com/solarpunk/"
+  },
+  {
+    "id": "parasites",
+    "title": "Parasites",
+    "author": "Matthew Samuels",
+    "format": "Novel",
+    "series": "The Navigator",
+    "volume": 1,
+    "pitch": "Lyra finally achieves spaceflight and discovers someone has already stripped the neighbouring worlds bare. Two explorers follow the trail of a missing scientist through narrow passages between universes.",
+    "url": "https://www.goodreads.com/book/show/48340117-parasites"
+  },
+  {
+    "id": "terraform",
+    "title": "The Terraformers",
+    "author": "Annalee Newitz",
+    "format": "Novel",
+    "kind": "Planetary ecology",
+    "pitch": "A ranger and a flying moose patrol a planet being landscaped for sale. A discovery inside a volcano could upend the whole development. Stay for the public transport debate several thousand years later.",
+    "url": "https://www.hachette.co.uk/titles/annalee-newitz/the-terraformers/9781405557634/"
+  },
+  {
+    "id": "viral",
+    "title": "Viral Airwaves",
+    "author": "Claudie Arseneault",
+    "format": "Novel",
+    "pitch": "A band of rebels has a secret to broadcast and a hot-air balloon to broadcast it from. Now they need a pilot. A chase through the skies of a country still reeling from a plague.",
+    "url": "https://claudiearseneault.com/series/viral-airwaves/"
+  },
+  {
+    "id": "society",
+    "title": "The Solarpunk Society",
+    "author": "GINGERBEARD",
+    "format": "Novel",
+    "pitch": "A Glaswegian comedy about the awkward business of organising a better society. Expect Scottish politics, big meetings and some very salty language. The author has put all 31 chapters online.",
+    "free": true,
+    "url": "https://thesolarpunksociety.com/read/"
+  },
+  {
+    "id": "working",
+    "title": "The Working",
+    "author": "BrightFlame",
+    "format": "Novel",
+    "pitch": "Betsy would settle for getting one ritual right. Then her coven gets wind of a threat to the living world. A dose of modern witchcraft for when you’ve had enough engineers for one evening.",
+    "url": "https://brightflame.com/the-working/"
+  },
+  {
+    "id": "mermaid",
+    "title": "Missing Mermaid",
+    "author": "A. E. Marling",
+    "format": "Novel",
+    "series": "Solarpunk Mysteries",
+    "volume": 2,
+    "pitch": "A woman volunteers for surgery that will let her live in the sea. When she vanishes, the search party faces a problem most detectives can safely ignore. Their missing person could be anywhere in the ocean.",
+    "url": "https://www.barnesandnoble.com/w/missing-mermaid-a-e-marling/1146535836?ean=9798341839601"
+  },
+  {
+    "id": "price",
+    "title": "You Knew the Price",
+    "author": "Susan Kaye Quinn",
+    "format": "Novel",
+    "series": "Nothing is Promised",
+    "volume": 2,
+    "pitch": "Zuri keeps the Los Angeles grid running. She has learnt to recognise most kinds of trouble, but the warning coming in from Power Island One is going to test whom she trusts.",
+    "url": "https://susankayequinn.com/books/you-knew-the-price"
+  },
+  {
+    "id": "kilo",
+    "title": "Of Kindness and Kilowatts",
+    "author": "Susan Kaye Quinn",
+    "format": "Novel",
+    "series": "Nothing is Promised",
+    "volume": 3,
+    "pitch": "Akemi has a public utility to oversee and an ailing father to look after. A rumour of a new source of energy gives the two physicists a puzzle they can work on together.",
+    "url": "https://susankayequinn.com/books/of-kindness-and-kilowatts"
+  },
+  {
+    "id": "hurts",
+    "title": "Yet You Cry When It Hurts",
+    "author": "Susan Kaye Quinn",
+    "format": "Novel",
+    "series": "Nothing is Promised",
+    "volume": 4,
+    "pitch": "A breakthrough in energy lands on Nitara’s desk at the International Energy Consortium. The hard part is figuring out who gets to set the terms once the whole world needs it.",
+    "url": "https://susankayequinn.com/books/yet-you-cry-when-it-hurts"
+  },
+  {
+    "id": "nomad",
+    "title": "No/Mad/Land",
+    "author": "Francesco Verso",
+    "format": "Novel",
+    "series": "I camminatori",
+    "volume": 2,
+    "from": "Italian",
+    "pitch": "Out of Rome at last, the travellers disagree about what their freedom is for. One group heads for the wilderness of Mongolia and Siberia. The other wants to put its technology at the service of endangered cultures.",
+    "url": "https://www.flametreepublishing.com/nomadland-isbn-9781787589278.html"
+  },
+  {
+    "id": "mirror",
+    "title": "Mirror Island",
+    "author": "Shel Graves",
+    "format": "Novel",
+    "series": "Solarpunk Transformation",
+    "volume": 2,
+    "pitch": "Doreena’s boss runs her working life down to the smallest detail. There is one trip she can make without his permission, and even she can’t explain how she gets to the island.",
+    "url": "https://sheltopianpress.com/mirror-island/"
+  },
+  {
+    "id": "sea",
+    "title": "The Seasteaders",
+    "author": "Shel Graves",
+    "format": "Novel",
+    "series": "Solarpunk Transformation",
+    "volume": 3,
+    "pitch": "Nata has spent her life watching the Rust Sea swallow the land. While the survivors fight over islands, her fellow students have a proposal for a settlement that can float beyond the reach of the war.",
+    "url": "https://sheltopianpress.com/the-seasteaders/"
+  },
+  {
+    "id": "dusk",
+    "title": "Dusk",
+    "author": "Matthew Samuels",
+    "format": "Novel",
+    "kind": "Ecological adventure",
+    "series": "The Navigator",
+    "volume": 2,
+    "pitch": "Two years on, Lyra is burning through its reserves even faster. A sighting in the farming city of Vulpes suggests something very large has made the journey between worlds too.",
+    "url": "https://www.goodreads.com/book/show/60804984-dusk"
+  },
+  {
+    "id": "exodus",
+    "title": "Exodus",
+    "author": "Matthew Samuels",
+    "format": "Novel",
+    "kind": "Ecological adventure",
+    "series": "The Navigator",
+    "volume": 3,
+    "pitch": "The people of Lyra like to plan for every eventuality. Now they’re scattered, pursued and running out of time to decide how much of their world they can carry with them.",
+    "url": "https://scifier.com/exodus-matthew-samuels-9798317318123/"
+  },
+  {
+    "id": "game",
+    "title": "Gamechanger",
+    "author": "L. X. Beckett",
+    "format": "Novel",
+    "kind": "Hopepunk",
+    "series": "The Bounceback",
+    "volume": 1,
+    "pitch": "Earth is healing and your neighbours can rate almost everything you do. A lawyer who used to compete in virtual worlds gets a client whose spectacularly bad reputation may be the least strange thing about him.",
+    "url": "https://www.lxbeckett.com/gamechanger/"
+  },
+  {
+    "id": "deal",
+    "title": "Dealbreaker",
+    "author": "L. X. Beckett",
+    "format": "Novel",
+    "kind": "Hopepunk",
+    "series": "The Bounceback",
+    "volume": 2,
+    "pitch": "Twenty years later the people who helped Earth recover have their sights on the solar system. Frankie Barnes is about to find out what kind of welcome awaits a species with our track record.",
+    "url": "https://www.lxbeckett.com/dealbreaker-2/"
+  },
+  {
+    "id": "newyork",
+    "title": "New York 2140",
+    "author": "Kim Stanley Robinson",
+    "format": "Novel",
+    "kind": "Climate fiction",
+    "pitch": "Lower Manhattan has canals for streets. In one apartment building a banker, a building superintendent and a pair of boys with a boat have surprisingly good reasons to get involved in each other’s business.",
+    "url": "https://www.hachettebookgroup.com/titles/kim-stanley-robinson/new-york-2140/9780316262330/"
+  },
+  {
+    "id": "burning",
+    "title": "Notes from the Burning Age",
+    "author": "Claire North",
+    "format": "Novel",
+    "kind": "Climate fiction",
+    "pitch": "A priest once sorted useful scraps of our digital lives from the dangerous knowledge that helped wreck the world. Now a political faction wants him to translate the forbidden bits. A spy story for anyone who loves archives.",
+    "url": "https://www.hachettebookgroup.com/titles/claire-north/notes-from-the-burning-age/9780316498852/?lens=orbit"
+  },
+  {
+    "id": "pirate",
+    "title": "The Light Pirate",
+    "author": "Lily Brooks-Dalton",
+    "format": "Novel",
+    "kind": "Climate fiction",
+    "pitch": "Wanda is born during a hurricane and named after it. As Florida empties around her, a neighbour who knows the local plants and animals gives her an education in how to stay.",
+    "url": "https://www.hachettebookgroup.com/titles/lily-brooks-dalton/the-light-pirate/9781538708286/"
+  },
+  {
+    "id": "mountain",
+    "title": "The Mountain in the Sea",
+    "author": "Ray Nayler",
+    "format": "Novel",
+    "kind": "Ecological mystery",
+    "pitch": "An octopus off the coast of Vietnam may be writing things down. A marine biologist, an android and a very secretive corporation all have an interest in what the marks might mean.",
+    "url": "https://www.raynayler.net/the-mountain-in-the-sea.html"
+  },
+  {
+    "id": "door",
+    "title": "A Door into Ocean",
+    "author": "Joan Slonczewski",
+    "format": "Novel",
+    "kind": "Ecological utopia",
+    "series": "Elysium",
+    "volume": 1,
+    "pitch": "On an ocean moon, people grow their tools and live on floating rafts. When soldiers arrive, the inhabitants turn their intimate knowledge of the sea to the problem of resisting an occupation without killing.",
+    "url": "https://biology.kenyon.edu/slonc/books/adoor_art/adoor_art.htm",
+    "label": "Explore the world"
+  },
+  {
+    "id": "interference",
+    "title": "Interference",
+    "author": "Sue Burke",
+    "format": "Novel",
+    "kind": "Planetary ecology",
+    "series": "Semiosis",
+    "volume": 2,
+    "pitch": "After two centuries of working out how to live with the neighbours, the inhabitants of Pax get visitors from Earth. The newcomers say they’re only here to do a little science.",
+    "url": "https://semiosispax.com/2019/03/28/a-first-look-at-interference/",
+    "label": "Author’s preview"
+  },
+  {
+    "id": "usurpation",
+    "title": "Usurpation",
+    "author": "Sue Burke",
+    "format": "Novel",
+    "kind": "Planetary ecology",
+    "series": "Semiosis",
+    "volume": 3,
+    "pitch": "A few descendants of the most powerful plant on Pax are quietly putting down roots on Earth. They think they can help us get along. How much influence over our behaviour would we give them in exchange for peace?",
+    "url": "https://sueburke.site/2024/10/29/on-sale-now-finally-usurpation/"
+  },
+  {
+    "id": "dispossessed",
+    "title": "The Dispossessed",
+    "author": "Ursula K. Le Guin",
+    "format": "Novel",
+    "kind": "Earlier utopia",
+    "pitch": "Shevek leaves a moon where almost everything is shared for a planet where even his physics might become somebody’s property. A book about the loneliness of having an idea your own community has no place for.",
+    "url": "https://www.ursulakleguin.com/dispossessed"
+  },
+  {
+    "id": "pala",
+    "title": "Island",
+    "author": "Aldous Huxley",
+    "format": "Novel",
+    "kind": "Earlier utopia",
+    "pitch": "A shipwrecked journalist walks into a society that has made room for meditation, medicine and quite a lot of play. The island also sits on oil. His employers know exactly what they want him to do.",
+    "url": "https://www.penguin.co.uk/books/358577/island-by-aldous-huxley/9780099477778"
+  },
+  {
+    "id": "edge",
+    "title": "Woman on the Edge of Time",
+    "author": "Marge Piercy",
+    "format": "Novel",
+    "kind": "Earlier utopia",
+    "pitch": "Confined in a psychiatric hospital, Connie makes contact with a village in a possible future. How the villagers raise a child is as strange to her as any of their inventions. A fierce, often painful read.",
+    "url": "https://www.penguinrandomhouse.com/books/131143/woman-on-the-edge-of-time-by-marge-piercy/"
+  },
+  {
+    "id": "record",
+    "title": "Record of a Spaceborn Few",
+    "author": "Becky Chambers",
+    "format": "Novel",
+    "kind": "Space communities",
+    "series": "Wayfarers",
+    "volume": 3,
+    "pitch": "For generations a fleet of ships has kept its people alive by wasting almost nothing. Now its young people can leave. An archivist, a caretaker and a teenager each have a different stake in what survives.",
+    "url": "https://www.hachette.co.uk/titles/becky-chambers/record-of-a-spaceborn-few/9781473647626/"
+  },
+  {
+    "id": "redmars",
+    "title": "Red Mars",
+    "author": "Kim Stanley Robinson",
+    "format": "Novel",
+    "kind": "Planetary ecology",
+    "series": "Mars",
+    "volume": 1,
+    "pitch": "The first hundred settlers bring the tools to change a planet and wildly different opinions on whether they should. There’s plenty of engineering here, starting with the politics of where to put the first settlement.",
+    "url": "https://www.penguinrandomhouse.com/books/156201/red-mars-by-kim-stanley-robinson/9780593358825/"
+  },
+  {
+    "id": "greenmars",
+    "title": "Green Mars",
+    "author": "Kim Stanley Robinson",
+    "format": "Novel",
+    "kind": "Planetary ecology",
+    "series": "Mars",
+    "volume": 2,
+    "pitch": "Mars is warming. Lichens are spreading. Underground, groups who barely agree on what a Martian is are trying to write a future they can all live with.",
+    "url": "https://www.penguinrandomhouse.com/books/156199/green-mars-by-kim-stanley-robinson/"
+  },
+  {
+    "id": "bluemars",
+    "title": "Blue Mars",
+    "author": "Kim Stanley Robinson",
+    "format": "Novel",
+    "kind": "Planetary ecology",
+    "series": "Mars",
+    "volume": 3,
+    "pitch": "Seas are forming on Mars while rising waters threaten Earth. Suddenly the people who spent their lives making a world habitable have to decide who gets to call it home.",
+    "url": "https://www.penguinrandomhouse.com/books/156194/blue-mars-by-kim-stanley-robinson/"
+  },
+  {
     "id": "seven",
     "title": "Seven Sisters",
     "author": "Susan Kaye Quinn",
@@ -14,7 +412,9 @@
     "author": "Becky Chambers",
     "format": "Novella",
     "pitch": "A monk who brews tea for strangers sets out to hear crickets. A robot steps out of the forest with a question for humanity. For an evening when you want a little company on the road.",
-    "url": "https://www.otherscribbles.com/a-psalm-for-the-wild-built"
+    "url": "https://www.otherscribbles.com/a-psalm-for-the-wild-built",
+    "series": "Monk & Robot",
+    "volume": 1
   },
   {
     "id": "creatures",
@@ -60,15 +460,6 @@
     "url": "https://www.world-weaver-press.com/store/p4/Multispecies_Cities.html"
   },
   {
-    "id": "garden",
-    "title": "A Half-Built Garden",
-    "author": "Ruthanna Emrys",
-    "format": "Novel",
-    "pitch": "A Chesapeake watershed volunteer answers a sensor alert in the small hours and finds extraterrestrial visitors. They have a rescue plan for humanity. The people who have been nursing Earth back to health have questions.",
-    "label": "Editor’s pick",
-    "url": "https://fivebooks.com/best-books/the-best-solarpunk-books-sarena-ulibarri/"
-  },
-  {
     "id": "weight",
     "title": "The Weight of Light: A Collection of Solar Futures",
     "author": "Joey Eschrich and Clark A. Miller, editors",
@@ -88,20 +479,14 @@
     "url": "https://digital.library.upenn.edu/women/sultana/dream/dream.html"
   },
   {
-    "id": "toolcase",
-    "title": "Murder in the Tool Library",
-    "author": "A. E. Marling",
-    "format": "Novel",
-    "pitch": "In a sun-powered garden city you can borrow almost anything. Someone has killed a painter at the library of things, and an improvised team of citizens has to solve a crime their society scarcely remembers how to handle.",
-    "url": "https://www.barnesandnoble.com/w/murder-in-the-tool-library-a-e-marling/1144354144"
-  },
-  {
     "id": "prayer",
     "title": "A Prayer for the Crown-Shy",
     "author": "Becky Chambers",
     "format": "Novella",
     "pitch": "Read after A Psalm for the Wild-Built. Dex and Mosscap bring their conversation into the villages of Panga. Everyone wants to meet the robot, and everyone seems to want something a little different from life.",
-    "url": "https://www.otherscribbles.com/a-prayer-for-the-crown-shy"
+    "url": "https://www.otherscribbles.com/a-prayer-for-the-crown-shy",
+    "series": "Monk & Robot",
+    "volume": 2
   },
   {
     "id": "light",
@@ -132,15 +517,6 @@
     "url": "https://www.world-weaver-press.com/store/p3/Solarpunk%3A_Ecological_and_Fantastical_Stories_in_a_Sustainable_World.html"
   },
   {
-    "id": "lost",
-    "title": "The Lost Cause",
-    "author": "Cory Doctorow",
-    "format": "Novel",
-    "pitch": "Young people are rebuilding a California city to welcome people displaced by climate change. Their fiercest opposition lives close enough to come to every council meeting. For anyone who likes their future politically messy.",
-    "label": "Audio excerpt",
-    "url": "https://craphound.com/lostcause/2023/10/12/the-lost-cause-excerpt/"
-  },
-  {
     "id": "between",
     "title": "The Long In-Between",
     "author": "Andrew Kenneson",
@@ -149,14 +525,6 @@
     "kind": "Related climate fiction",
     "free": true,
     "url": "https://grist.org/climate-fiction/imagine2200-the-long-in-between/"
-  },
-  {
-    "id": "working",
-    "title": "The Working",
-    "author": "BrightFlame",
-    "format": "Novel",
-    "pitch": "Betsy would settle for getting one ritual right. Then her coven gets wind of a threat to the living world. A dose of modern witchcraft for when you’ve had enough engineers for one evening.",
-    "url": "https://brightflame.com/the-working/"
   },
   {
     "id": "harvest",
@@ -221,15 +589,6 @@
     "kind": "Related climate fiction",
     "free": true,
     "url": "https://grist.org/climate-fiction/imagine2200-the-case-of-the-missing-lake/"
-  },
-  {
-    "id": "society",
-    "title": "The Solarpunk Society",
-    "author": "GINGERBEARD",
-    "format": "Novel",
-    "pitch": "A Glaswegian comedy about the awkward business of organising a better society. Expect Scottish politics, big meetings and some very salty language. The author has put all 31 chapters online.",
-    "free": true,
-    "url": "https://thesolarpunksociety.com/read/"
   },
   {
     "id": "seed",

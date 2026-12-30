@@ -12,6 +12,7 @@ const moods = ["All", ...new Set(original.map((b) => b.mood))];
 const genres = [...moods, "Solarpunk"];
 const freeRead = (b) => b.free || b.url.includes("gutenberg.org");
 const countFree = solar.filter(freeRead).length;
+const countNovels = solar.filter((b) => b.format === "Novel").length;
 const formats = [
   "All formats",
   "Short story",
@@ -158,7 +159,7 @@ function binding(book, large = false) {
   const index = genres.indexOf(book.mood) - 1;
   return `<div class="binding${large ? " binding-large" : ""}" aria-hidden="true" style="--cloth:${solarCloth[book.format] || inks[index]};--gilt:${pigments[index]}">
  ${large ? "<span>Ū K K I &nbsp; ✦ &nbsp; F I C T I O N</span>" : ""}<svg viewBox="0 0 160 160" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="${large ? 1.3 : 3}">${motif(book.mood)}</svg>
- ${large ? `<span>${e(book.mood)}</span>` : ""}</div>`;
+ ${large ? `<span>${e(book.kind || book.mood)}</span>` : ""}</div>`;
 }
 export const shelfTabs = (
   fiction = false,
@@ -174,6 +175,7 @@ let current = books[0],
   solarShelf = false,
   freeOnly = false,
   coreOnly = false,
+  hideSequels = false,
   format = 0,
   reading = 0,
   query = "";
@@ -183,8 +185,17 @@ export function resetFiction(id, entering) {
     solarShelf = id === "solarpunk" || !!(selection && isSolar(selection));
     mood = reading = format = 0;
     query = "";
-    coreOnly = solarShelf && location.hash === "#fiction/solarpunk/only";
-    freeOnly = solarShelf && location.hash === "#fiction/solarpunk/free";
+    const filters = id === "solarpunk" ? location.hash.split("/").slice(2) : [];
+    coreOnly = filters.includes("only");
+    freeOnly = filters.includes("free");
+    hideSequels = false;
+    if (
+      solarShelf &&
+      (selection
+        ? selection.format === "Novel"
+        : !filters.length || filters.includes("novels"))
+    )
+      format = formats.indexOf("Novel");
   }
   const pool = matches();
   current =
@@ -201,16 +212,20 @@ function matches() {
       (solarShelf ? isSolar(b) : !mood || moods[mood] === b.mood) &&
       (!freeOnly || freeRead(b)) &&
       (!coreOnly || !b.kind) &&
+      (!hideSequels || !b.volume || b.volume === 1) &&
       (!format || b.format === formats[format]) &&
       (!reading || status(b) === reading - 1) &&
-      [b.title, b.author, b.mood, b.from, b.pitch, b.kind, b.format]
+      [b.title, b.author, b.mood, b.from, b.pitch, b.kind, b.format, b.series]
         .join(" ")
         .toLowerCase()
         .includes(needle),
   );
 }
 function genre(b) {
-  return [b.kind || b.mood, b.format].filter(Boolean).map(e).join(" · ");
+  return [b.kind || b.mood, b.format, b.volume && "Book " + b.volume]
+    .filter(Boolean)
+    .map(e)
+    .join(" · ");
 }
 function listing() {
   const list = matches();
@@ -248,7 +263,7 @@ export function fiction({ content, options, link, action }) {
  <div class="story-art">${binding(b, true)}</div>
  <div class="story-copy"><div class="pocket">${binding(b)}</div><small>${genre(b)} · ${b.from === "English" ? "English original" : "Translated from " + e(b.from)}</small>
  <h2 tabindex="-1" id="story-title" aria-live="polite">${e(b.title)}</h2>
- <div class="story-by">by ${e(b.author)}</div>
+ <div class="story-by">by ${e(b.author)}${b.series ? " · " + e(b.series) : ""}</div>
  <p>${e(b.pitch)}</p>
  <div class="tools"><button class="btn" data-surprise>${icon("shuffle")} Surprise me</button>
  ${link(b.url, label)}
@@ -257,9 +272,9 @@ export function fiction({ content, options, link, action }) {
  ${action(k, icon("pen-line") + (note ? " Edit note" : " Add note"))}</div>
  ${note ? `<details class="story-note"><summary>My note ${icon("plus")}</summary>${content(note)}</details>` : ""}
  </div></section>
- <div class="row stories-intro"><h2>${solarShelf ? "Solarpunk & related stories" : "Browse the shelf"}</h2><span>${solarShelf ? solar.length + " titles · " + countFree + " free to read" : books.length + " titles in English · " + books.filter((b) => b.from !== "English").length + " in translation"}</span></div>
- <div class="story-moods" aria-label="Genre" role="group">${solarShelf ? `<button data-core aria-pressed="${coreOnly}">Solarpunk only</button><button data-free aria-pressed="${freeOnly}">Free to read</button>` : moods.map((m, i) => `<button data-mood="${i}" aria-pressed="${i === mood}">${m}</button>`).join("") + '<a href="#fiction/solarpunk">Solarpunk ↗</a>'}</div>
- <div class="filters"><label class="find">${icon("search")}<input type="search" id="story-search" aria-label="Search fiction" placeholder="Title, author or original language" value="${e(query)}"></label>
+ <div class="row stories-intro"><h2>${solarShelf ? "Solarpunk & related fiction" : "Browse the shelf"}</h2><span>${solarShelf ? countNovels + " novels · " + solar.length + " titles overall · " + countFree + " free" : books.length + " titles in English · " + books.filter((b) => b.from !== "English").length + " in translation"}</span></div>
+ <div class="story-moods" aria-label="Shelf filters" role="group">${solarShelf ? `<button data-core aria-pressed="${coreOnly}">Solarpunk only</button><button data-starts aria-pressed="${hideSequels}">Hide sequels</button><button data-free aria-pressed="${freeOnly}">Free to read</button>` : moods.map((m, i) => `<button data-mood="${i}" aria-pressed="${i === mood}">${m}</button>`).join("") + '<a href="#fiction/solarpunk">Solarpunk ↗</a>'}</div>
+ <div class="filters"><label class="find">${icon("search")}<input type="search" id="story-search" aria-label="Search fiction" placeholder="Title, author, series or language" value="${e(query)}"></label>
  ${solarShelf ? `<select id="story-format" aria-label="Format">${options(formats, format)}</select>` : ""}
  <select id="story-state" aria-label="Filter my shelf">${options(["All statuses", ...statuses], reading)}</select></div>
  <div id="story-results">${listing()}</div></section>`;
@@ -289,6 +304,11 @@ export function bindFiction(root, paint, render) {
       ev.currentTarget.setAttribute("aria-pressed", coreOnly);
       refresh();
     };
+    root.querySelector("[data-starts]").onclick = (ev) => {
+      hideSequels = !hideSequels;
+      ev.currentTarget.setAttribute("aria-pressed", hideSequels);
+      refresh();
+    };
     root.querySelector("[data-free]").onclick = (ev) => {
       freeOnly = !freeOnly;
       ev.currentTarget.setAttribute("aria-pressed", freeOnly);
@@ -316,7 +336,7 @@ export function bindFiction(root, paint, render) {
   root.querySelector("#story-results").onclick = (ev) => {
     if (ev.target.closest("[data-clear]")) {
       mood = reading = format = 0;
-      freeOnly = coreOnly = false;
+      freeOnly = coreOnly = hideSequels = false;
       query = "";
       render();
       root.querySelector("#story-search").focus({ preventScroll: true });
