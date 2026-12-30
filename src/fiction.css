@@ -366,3 +366,56 @@
     width: 100%;
   }
 }
+.story-moods a {
+  display: flex;
+  align-items: center;
+  padding: 8px 16px;
+  color: #245b40;
+  background: #e7ecda;
+  border: 1px solid #c2ceab;
+  border-radius: 30px;
+  font-size: 15px;
+}
+.story-moods a:hover {
+  border-color: #245b40;
+}
+.story-copy button:disabled {
+  opacity: 0.55;
+  cursor: default;
+  background: var(--ink);
+}
+.story-list small {
+  display: block;
+  line-height: 1.6;
+}
+@media (max-width: 670px) {
+  .fiction-heading {
+    gap: 15px;
+  }
+  .stories .shelf-tabs,
+  .shelf-heading .shelf-tabs {
+    width: 100%;
+  }
+  .atlas .shelf-tabs a {
+    flex: 1;
+    padding: 9px 10px;
+    min-width: 0;
+  }
+  .story-moods a {
+    padding: 9px 12px;
+    font-size: 14px;
+  }
+  .stories .filters select {
+    flex: 1;
+    min-width: 128px;
+  }
+  .stories .filters .find {
+    flex-basis: 100%;
+  }
+  .story-moods button[data-core],
+  .story-moods button[data-free] {
+    font-size: 14px;
+    flex: 1;
+    padding: 10px 4px;
+  }
+}

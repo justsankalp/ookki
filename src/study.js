@@ -615,7 +615,11 @@ export async function draw(name, arg) {
   filter = "";
   document.title =
     (nav[page] ||
-      (page === "fiction" ? "Fiction" : "") ||
+      (page === "fiction"
+        ? arg === "solarpunk" || findStory(arg)?.mood === "Solarpunk"
+          ? "Solarpunk"
+          : "Fiction"
+        : "") ||
       (page === "case" ? cases[id][1] : "Storage")) + " · Ūkki";
   app.innerHTML = '<div class="atlas"></div>';
   render();

@@ -1,0 +1,325 @@
+[
+  {
+    "id": "seven",
+    "title": "Seven Sisters",
+    "author": "Susan Kaye Quinn",
+    "format": "Short story",
+    "pitch": "Solar panels shade a tea plantation. Four of the ten harvesting robots still work, the woman who can fix them is ill, and the cooperative has a decision to make about a stranger. A wonderfully specific bad morning in a better world.",
+    "free": true,
+    "url": "https://grist.org/climate-fiction/imagine2200-seven-sisters/"
+  },
+  {
+    "id": "monk",
+    "title": "A Psalm for the Wild-Built",
+    "author": "Becky Chambers",
+    "format": "Novella",
+    "pitch": "A monk who brews tea for strangers sets out to hear crickets. A robot steps out of the forest with a question for humanity. For an evening when you want a little company on the road.",
+    "url": "https://www.otherscribbles.com/a-psalm-for-the-wild-built"
+  },
+  {
+    "id": "creatures",
+    "title": "Solarpunk Creatures",
+    "author": "Christoph Rupprecht and fellow editors",
+    "format": "Collection",
+    "pitch": "A robot dog goes looking for rain. Crows cause trouble at a solar farm. An intelligence on the run finds an unlikely getaway vehicle in a vacuum cleaner. Come for the machines and stay for the animals.",
+    "url": "https://www.world-weaver-press.com/store/p6/Solarpunk_Creatures.html"
+  },
+  {
+    "id": "grid",
+    "title": "Efficiency",
+    "author": "Paolo Bacigalupi",
+    "format": "Short story",
+    "pitch": "A neighbourhood in Chicago has power of its own. The AI running the city’s grid has an excellent argument for taking it back. A very local fight over who gets to decide what counts as efficient. Also in Cities of Light.",
+    "free": true,
+    "url": "https://grist.org/fix/climate-fiction/fiction-efficiency-paolo-bacigalupi-future-chicago/"
+  },
+  {
+    "id": "cabbage",
+    "title": "Cabbage Koora: A Prognostic Autobiography",
+    "author": "Sanjana Sekhar",
+    "format": "Short story",
+    "pitch": "A call to Ammamma about cooking cabbage stretches across decades of family life. A lovely, funny way to travel into the future, one slightly awkward video call at a time.",
+    "kind": "Related climate fiction",
+    "free": true,
+    "url": "https://grist.org/climate-fiction/imagine2200-cabbage-koora/"
+  },
+  {
+    "id": "another",
+    "title": "Another Life",
+    "author": "Sarena Ulibarri",
+    "format": "Novella",
+    "pitch": "Galacia helps neighbours settle disputes. A test for reincarnation reveals that her previous self once argued for abandoning the planet her community has spent years repairing. Now everyone knows.",
+    "url": "https://www.stelliform.press/index.php/product/another-life-by-sarena-ulibarri/"
+  },
+  {
+    "id": "cities",
+    "title": "Multispecies Cities: Solarpunk Urban Futures",
+    "author": "Christoph Rupprecht and fellow editors",
+    "format": "Collection",
+    "pitch": "Twenty-four writers make room in the city for other species. Look out for the mammoth crossing Asia, a former supersoldier trying to be useful in Tokyo, and a Tamil child who learns to read the stars.",
+    "url": "https://www.world-weaver-press.com/store/p4/Multispecies_Cities.html"
+  },
+  {
+    "id": "garden",
+    "title": "A Half-Built Garden",
+    "author": "Ruthanna Emrys",
+    "format": "Novel",
+    "pitch": "A Chesapeake watershed volunteer answers a sensor alert in the small hours and finds extraterrestrial visitors. They have a rescue plan for humanity. The people who have been nursing Earth back to health have questions.",
+    "label": "Editor’s pick",
+    "url": "https://fivebooks.com/best-books/the-best-solarpunk-books-sarena-ulibarri/"
+  },
+  {
+    "id": "weight",
+    "title": "The Weight of Light: A Collection of Solar Futures",
+    "author": "Joey Eschrich and Clark A. Miller, editors",
+    "format": "Collection",
+    "pitch": "Four stories, with art and essays, follow sunlight into the world of power bills and political bargains. A particularly good choice if you’ve ever doodled your own design for an off-grid settlement.",
+    "free": true,
+    "url": "https://csi.asu.edu/books/weight/"
+  },
+  {
+    "id": "sultana",
+    "title": "Sultana’s Dream",
+    "author": "Rokeya Sakhawat Hossain",
+    "format": "Short story",
+    "pitch": "In this 1905 vision of Ladyland, scientists harness sunlight and collect water from the air. A visitor keeps getting tripped up by the curious rules of everyday life. An early South Asian ancestor of the genre.",
+    "kind": "Early utopia",
+    "free": true,
+    "url": "https://digital.library.upenn.edu/women/sultana/dream/dream.html"
+  },
+  {
+    "id": "toolcase",
+    "title": "Murder in the Tool Library",
+    "author": "A. E. Marling",
+    "format": "Novel",
+    "pitch": "In a sun-powered garden city you can borrow almost anything. Someone has killed a painter at the library of things, and an improvised team of citizens has to solve a crime their society scarcely remembers how to handle.",
+    "url": "https://www.barnesandnoble.com/w/murder-in-the-tool-library-a-e-marling/1144354144"
+  },
+  {
+    "id": "prayer",
+    "title": "A Prayer for the Crown-Shy",
+    "author": "Becky Chambers",
+    "format": "Novella",
+    "pitch": "Read after A Psalm for the Wild-Built. Dex and Mosscap bring their conversation into the villages of Panga. Everyone wants to meet the robot, and everyone seems to want something a little different from life.",
+    "url": "https://www.otherscribbles.com/a-prayer-for-the-crown-shy"
+  },
+  {
+    "id": "light",
+    "title": "Cities of Light: A Collection of Solar Futures",
+    "author": "Joey Eschrich and Clark A. Miller, editors",
+    "format": "Collection",
+    "pitch": "Visit Chicago, Portland, San Juan and San Antonio after the switch to solar. Start with S. B. Divya in Puerto Rico, or see what happens when Paolo Bacigalupi puts an algorithm in charge of a city’s electricity.",
+    "free": true,
+    "url": "https://csi.asu.edu/story/cities-of-light/"
+  },
+  {
+    "id": "shade",
+    "title": "And Now the Shade",
+    "author": "Rich Larson",
+    "format": "Short story",
+    "pitch": "A bioengineer is stuck. Somewhere in her dying grandmother’s dreams is a clue that might help. A story about the things a family knows that a laboratory has yet to discover.",
+    "kind": "Related climate fiction",
+    "free": true,
+    "url": "https://grist.org/climate-fiction/imagine2200-and-now-the-shade/"
+  },
+  {
+    "id": "brazil",
+    "title": "Solarpunk: Ecological and Fantastical Stories in a Sustainable World",
+    "author": "Gerson Lodi-Ribeiro, editor",
+    "format": "Collection",
+    "pitch": "Go back to the genre’s Brazilian beginnings. Writers from Brazil and Portugal imagine clean energy in the hands of people with ambitions, grudges and appetites for power. Translated by Fábio Fernandes.",
+    "from": "Portuguese",
+    "url": "https://www.world-weaver-press.com/store/p3/Solarpunk%3A_Ecological_and_Fantastical_Stories_in_a_Sustainable_World.html"
+  },
+  {
+    "id": "lost",
+    "title": "The Lost Cause",
+    "author": "Cory Doctorow",
+    "format": "Novel",
+    "pitch": "Young people are rebuilding a California city to welcome people displaced by climate change. Their fiercest opposition lives close enough to come to every council meeting. For anyone who likes their future politically messy.",
+    "label": "Audio excerpt",
+    "url": "https://craphound.com/lostcause/2023/10/12/the-lost-cause-excerpt/"
+  },
+  {
+    "id": "between",
+    "title": "The Long In-Between",
+    "author": "Andrew Kenneson",
+    "format": "Short story",
+    "pitch": "A father lets a field grow wild in memory of his daughter. On the other side of the property line, his neighbour still has a farm to run. Time passes in small entries, like seasons in a field notebook.",
+    "kind": "Related climate fiction",
+    "free": true,
+    "url": "https://grist.org/climate-fiction/imagine2200-the-long-in-between/"
+  },
+  {
+    "id": "working",
+    "title": "The Working",
+    "author": "BrightFlame",
+    "format": "Novel",
+    "pitch": "Betsy would settle for getting one ritual right. Then her coven gets wind of a threat to the living world. A dose of modern witchcraft for when you’ve had enough engineers for one evening.",
+    "url": "https://brightflame.com/the-working/"
+  },
+  {
+    "id": "harvest",
+    "title": "When It’s Time to Harvest",
+    "author": "Renan Bernardo",
+    "format": "Short story",
+    "pitch": "An ageing couple have spent their lives making a farm flourish. Handing it over turns out to be harder than growing anything on it. A tender story about what survives the people who built it.",
+    "kind": "Related climate fiction",
+    "free": true,
+    "url": "https://grist.org/climate-fiction/imagine2200-when-its-time-to-harvest/"
+  },
+  {
+    "id": "summer",
+    "title": "Glass and Gardens: Solarpunk Summers",
+    "author": "Sarena Ulibarri, editor",
+    "format": "Collection",
+    "pitch": "Seventeen tales for hot days. Take your pick of a murder at a weather facility, public art in Milan or a visit to the Svalbard seed vault. The glowing implants are a particularly strange way to judge the neighbours.",
+    "url": "https://www.world-weaver-press.com/store/p1/Glass_and_Gardens%3A_Solarpunk_Summers.html"
+  },
+  {
+    "id": "sweet",
+    "title": "Sweet Water From Salt",
+    "author": "Jeremy Pak Nelson",
+    "format": "Short story",
+    "pitch": "A son takes his parents’ ship home with a cargo of living bees. Every decision at sea has to work for the tiny passengers too. A seafaring story with grief humming just below deck.",
+    "kind": "Related climate fiction",
+    "free": true,
+    "url": "https://grist.org/climate-fiction/imagine-2200-sweet-water-from-salt/"
+  },
+  {
+    "id": "newer",
+    "title": "When We Hold Each Other Up",
+    "author": "Phoebe Wagner",
+    "format": "Novella",
+    "pitch": "The people trusted to keep cities in balance with a recovering landscape have overstepped. In Appalachia, a stranger brings Rowan a warning about the expanding city and the people in its path.",
+    "url": "https://www.android-press.com/product-page/when-we-hold-each-other-up-ebook"
+  },
+  {
+    "id": "detroit",
+    "title": "Under the Grid",
+    "author": "Andrew Dana Hudson",
+    "format": "Short story",
+    "pitch": "Imagine walking through Detroit under a vast canopy of solar panels. What would the streets feel like? Explore the city from underneath its most ambitious invention. Also in The Weight of Light.",
+    "free": true,
+    "url": "https://grist.org/article/under-the-grid-detroit-goes-full-on-solar-in-this-fictional-future/"
+  },
+  {
+    "id": "winters",
+    "title": "Glass and Gardens: Solarpunk Winters",
+    "author": "Sarena Ulibarri, editor",
+    "format": "Collection",
+    "pitch": "What happens to a solar future when the days get short? Seventeen winter stories stretch from narwhal migration routes to a living city whose health is tangled up with that of its caretaker.",
+    "label": "Read review",
+    "url": "https://www.publishersweekly.com/9781732254688"
+  },
+  {
+    "id": "lake",
+    "title": "The Case of the Missing Lake",
+    "author": "Colby Devitt",
+    "format": "Short story",
+    "pitch": "Lake Ballona has disappeared. For a lead on where it went, someone is going to have to listen to the fungi. An ecological mystery with a superbly odd set of witnesses.",
+    "kind": "Related climate fiction",
+    "free": true,
+    "url": "https://grist.org/climate-fiction/imagine2200-the-case-of-the-missing-lake/"
+  },
+  {
+    "id": "society",
+    "title": "The Solarpunk Society",
+    "author": "GINGERBEARD",
+    "format": "Novel",
+    "pitch": "A Glaswegian comedy about the awkward business of organising a better society. Expect Scottish politics, big meetings and some very salty language. The author has put all 31 chapters online.",
+    "free": true,
+    "url": "https://thesolarpunksociety.com/read/"
+  },
+  {
+    "id": "seed",
+    "title": "The Seed Dropper",
+    "author": "simóne j banks",
+    "format": "Short story",
+    "pitch": "June goes back to Louisiana to plant a landscape his family lost to flooding. Getting things to grow again means deciding what to do with the history in the ground.",
+    "kind": "Related climate fiction",
+    "free": true,
+    "url": "https://grist.org/climate-fiction/imagine2200-the-seed-dropper/"
+  },
+  {
+    "id": "sunv",
+    "title": "Sunvault: Stories of Solarpunk and Eco-Speculation",
+    "author": "Phoebe Wagner and Brontë Christopher Wieland, editors",
+    "format": "Collection",
+    "pitch": "An early gathering of solarpunk fiction, poetry and illustration. These pieces linger at the instant when a bad future can still be nudged off course. An excellent book to open at random.",
+    "url": "https://sunvaultantho.wordpress.com/sunvault/"
+  },
+  {
+    "id": "tidings",
+    "title": "Tidings",
+    "author": "Rich Larson",
+    "format": "Short story",
+    "pitch": "Tiny machines with a taste for plastic, video tattoos and dolphins. A handful of quick glimpses into a future strange enough to make you wish each glimpse lasted a few pages longer.",
+    "kind": "Related climate fiction",
+    "free": true,
+    "url": "https://grist.org/climate-fiction/imagine2200-tidings/"
+  },
+  {
+    "id": "defiance",
+    "title": "Different Kinds of Defiance",
+    "author": "Renan Bernardo",
+    "format": "Collection",
+    "pitch": "A Brazilian writer follows ordinary people through the stubborn, inventive work of surviving together. Look for the Rio stories and the small acts of resistance that add up across a neighbourhood.",
+    "url": "https://www.android-press.com/product-page/different-kinds-of-defiance-paperback"
+  },
+  {
+    "id": "rain",
+    "title": "Our Continuity, Each of Us Raindrops",
+    "author": "Parker M. O’Neill",
+    "format": "Short story",
+    "pitch": "Two brothers head out to record endangered species. The journey grows dangerous, and their idea of what they can do for the creatures they find begins to change.",
+    "kind": "Related climate fiction",
+    "free": true,
+    "url": "https://grist.org/climate-fiction/imagine2200-our-continuity-each-of-us-raindrops/"
+  },
+  {
+    "id": "halfc",
+    "title": "Halfway to Better",
+    "author": "Susan Kaye Quinn",
+    "format": "Collection",
+    "pitch": "A half-flooded lighthouse, an oyster bed and a city patrolled by bots after the humans leave. Quinn has a knack for spotting the little everyday temptations that come with a transformed landscape.",
+    "url": "https://susankayequinn.com/books/halfway-to-better"
+  },
+  {
+    "id": "dance",
+    "title": "When We Are Ruins, Dance on Us",
+    "author": "M Jesuthasan",
+    "format": "Short story",
+    "pitch": "Singapore’s old Supreme Court has been empty for more than a century. It has a lot to say about that. A wonderfully pompous narrator for a story about who gets to inherit a city.",
+    "kind": "Related climate fiction",
+    "free": true,
+    "url": "https://grist.org/climate-fiction/imagine-2200-when-we-are-ruins/"
+  },
+  {
+    "id": "bright",
+    "title": "Bright Green Futures: 2024",
+    "author": "Susan Kaye Quinn, editor",
+    "format": "Collection",
+    "pitch": "Guests from a climate fiction podcast imagine what people might do for one another in a changing world. Try a flooded Rio de Janeiro, trees with minds of their own, or the company of space centipedes.",
+    "url": "https://susankayequinn.com/books/bright-green-futures-2024-solarpunk-anthology"
+  },
+  {
+    "id": "heir",
+    "title": "Heirloom",
+    "author": "Joy Donnell",
+    "format": "Short story",
+    "pitch": "In a city that prizes scientific achievement, a woman keeps a gift from her ancestors hidden. The future of the place may depend on precisely what she has been keeping out of sight.",
+    "kind": "Related climate fiction",
+    "free": true,
+    "url": "https://grist.org/climate-fiction/imagine2200-heirloom/"
+  },
+  {
+    "id": "future",
+    "title": "Fighting for the Future: Cyberpunk and Solarpunk Tales",
+    "author": "Phoebe Wagner, editor",
+    "format": "Collection",
+    "pitch": "A double bill of futures. Read the cyberpunk stories for the thrill of fighting back and the solarpunk stories to see what the victors might build together.",
+    "kind": "Genre crossover",
+    "url": "https://www.android-press.com/product-page/fighting-for-the-future-cyberpunk-and-solarpunk-tales-paperback"
+  }
+]

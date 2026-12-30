@@ -8,7 +8,9 @@ An institution in the making, rooted in Bharat. How can people with unusual idea
 
 [Open the fiction shelf](https://ookki.sankalp.life/#fiction) from the home page or Library. Choose a genre, search by title, author or original language, or use **Surprise me**. Each title has a permanent link, optional notes and its own reading status. Choose **For later** to save a book. Notes and status use the same backup and account sync as the study shelves.
 
-The public list is in `src/fiction.json`. Keep each short alphabetic ID stable, since it also links private notes, shelf status and URLs. The illustrated bindings are original genre motifs. The linked publishers, authors, libraries and public-domain collections provide edition details or reading access.
+The [Solarpunk shelf](https://ookki.sankalp.life/#fiction/solarpunk) includes a [core selection](https://ookki.sankalp.life/#fiction/solarpunk/only) and [free reading links](https://ookki.sankalp.life/#fiction/solarpunk/free). Filter by format and reading status. Related climate fiction, crossovers and earlier utopias are labelled separately. Two of the individual stories also appear in the Arizona State University collections.
+
+The public lists are in `src/fiction.json` and `src/solarpunk.json`. Keep each short alphabetic ID stable, since it also links private notes, shelf status and URLs. The illustrated bindings are original genre motifs. The linked publishers, authors, libraries and public-domain collections provide edition details or reading access.
 
 ## One sitting
 
