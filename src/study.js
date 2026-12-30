@@ -1,3 +1,10 @@
+import {
+  fiction,
+  bindFiction,
+  resetFiction,
+  shelfTabs,
+  findStory,
+} from "./fiction.js";
 import c from "./catalog.json";
 import { people, brand } from "./home.js";
 import { paint } from "./main.js";
@@ -290,11 +297,14 @@ function results() {
 }
 function library() {
   return (
+    '<div class="row shelf-heading">' +
     title(
       "Energy · Intelligence · Manufacturing",
       "Library",
       "201 books, 36 case readings and a set of deeper studies. Book numbers connect each session to the shelf.",
     ) +
+    shelfTabs() +
+    "</div>" +
     `<div class="filters">${pick("view", "Collection", views, view)}${!view ? pick("state", "Show", ["All books", ...states], stateFilter) : ""}${search()}</div><div id="results">${results()}</div>`
   );
 }
@@ -372,6 +382,7 @@ function openEditor(k) {
           : cases[a][6];
   } else if (kind === "principle")
     title = cases[a][1] + " × " + cases[b][1] + " · " + prompts[n];
+  else if (kind === "fiction" && findStory(a)) title = findStory(a).title;
   else if (kind === "resource") {
     const row = data[a][b];
     title = row[[4, 1, 1, 2, 1, 0][a]];
@@ -394,7 +405,10 @@ function openEditor(k) {
       caseId,
       title,
       fixed,
-      context: cases[caseId]?.[1],
+      context:
+        kind === "fiction"
+          ? "Fiction · " + findStory(a)?.author
+          : cases[caseId]?.[1],
     },
     render,
   );
@@ -409,6 +423,7 @@ function render() {
     study: today,
     phases,
     library,
+    fiction: () => fiction({ content, options, link, action }),
     notebook,
     compare,
     circle,
@@ -420,7 +435,7 @@ function render() {
   )
     .map(
       ([k, label]) =>
-        `<a href="#${k}" ${page === k || (page === "case" && k === "phases") ? 'aria-current="page"' : ""}>${label}</a>`,
+        `<a href="#${k}" ${page === k || (page === "fiction" && k === "library") || (page === "case" && k === "phases") ? 'aria-current="page"' : ""}>${label}</a>`,
     )
     .join(
       "",
@@ -432,6 +447,7 @@ function render() {
     )
       el.open = true;
   paint();
+  if (page === "fiction") bindFiction(app, paint, render);
   if ($("#search"))
     $("#search").oninput = (ev) => {
       filter = ev.target.value;
@@ -567,7 +583,8 @@ addEventListener("atlas-refresh", () => {
     !$("#post") &&
     !$("#auth") &&
     !$("#change input:focus") &&
-    !$("#search:focus")
+    !$("#search:focus") &&
+    !$("#story-search:focus")
   )
     render();
 });
@@ -586,8 +603,9 @@ export async function draw(name, arg) {
       );
   }
   if (location.hash.slice(1).split("/")[0] !== name) return;
+  if (name === "fiction") resetFiction(arg, page !== "fiction");
   page =
-    Object.hasOwn(nav, name) || ["case", "settings"].includes(name)
+    Object.hasOwn(nav, name) || ["case", "settings", "fiction"].includes(name)
       ? name
       : "study";
   id = Number.isInteger(+arg) && cases[+arg] ? +arg : 0;
@@ -596,7 +614,9 @@ export async function draw(name, arg) {
   if (name === "compare" && arg && id < 12) comparison = [id, id + 1, 0];
   filter = "";
   document.title =
-    (nav[page] || (page === "case" ? cases[id][1] : "Storage")) + " · Ūkki";
+    (nav[page] ||
+      (page === "fiction" ? "Fiction" : "") ||
+      (page === "case" ? cases[id][1] : "Storage")) + " · Ūkki";
   app.innerHTML = '<div class="atlas"></div>';
   render();
   scrollTo({ top: 0, behavior: "instant" });

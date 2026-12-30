@@ -4,6 +4,12 @@
 
 An institution in the making, rooted in Bharat. How can people with unusual ideas get the time, tools and funding to improve life? The study atlas starts with energy, intelligence and manufacturing.
 
+## Fiction
+
+[Open the fiction shelf](https://ookki.sankalp.life/#fiction) from the home page or Library. Choose a genre, search by title, author or original language, or use **Surprise me**. Each title has a permanent link, optional notes and its own reading status. Choose **For later** to save a book. Notes and status use the same backup and account sync as the study shelves.
+
+The public list is in `src/fiction.json`. Keep each short alphabetic ID stable, since it also links private notes, shelf status and URLs. The illustrated bindings are original genre motifs. The linked publishers, authors, libraries and public-domain collections provide edition details or reading access.
+
 ## One sitting
 
 1. Decide whether to fund Bhabha’s proposed institute or three university grants. Write down what you would expect in two years.

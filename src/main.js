@@ -25,6 +25,7 @@ import {
   Download,
   Pencil,
   ChevronRight,
+  Shuffle,
 } from "lucide";
 const icons = {
   ArrowRight,
@@ -50,6 +51,7 @@ const icons = {
   Download,
   Pencil,
   ChevronRight,
+  Shuffle,
 };
 export const paint = () => createIcons({ icons });
 const app = document.querySelector("#app");
